@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rest Countries</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+    <nav>
+        <div class="nav-brand">
+            <h3><i class="fa-solid fa-earth-americas"></i> Countries of the World</h3>
+        </div>
+        <button class="hamburger" id="hamburger" onclick="document.getElementById('nav-links').classList.toggle('active')">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+        <div class="nav-links" id="nav-links">
+            <a href="">Explore</a>
+            <a href="">Regions</a>
+            <a href="">Statistics</a>
+            <div class="nav-icons">
+                <i class="fa-solid fa-moon"></i>
+                <i class="fa-solid fa-language"></i>
+            </div>
+        </div>
+    </nav>
+    <div id="container">
+        <h2>Discover the World</h2>
+        <p>Explore detailed information about nations across the globe,
+             from population statistics to cultural highlights.
+        </p>
+        <div class="search">
+            <input id="search" type="text" placeholder="Search for a country..." />
+        </div>
+        <div class="region-button">
+            <button data-region="Africa">Africa</button>
+            <button data-region="Americas">Americas</button>
+            <button data-region="Asia">Asia</button>
+            <button data-region="Europe">Europe</button>
+            <button data-region="Oceania">Oceania</button>
+        </div>
+        <p id="loading-message">Loading Countries...</p>
+        <p id="error">Failed to load Countries.</p>
+    </div>
+    <div id="content">
+        <div class="card">
+            <img src="https://flagcdn.com/w320/fr.png" alt="France">
+            <h3>France</h3>
+            <p>Population: 68 million</p>
+            <p>Region: Europe</p>
+            <P>Capital: Paris</P>
+        </div>
+        <div class="card">
+            <img src="https://flagcdn.com/w320/jp.png" alt="Japan">
+            <h3>Japan</h3>
+            <p>Population: 126 million</p>
+            <p>Region: Asia</p>
+            <P>Capital: Tokyo</P>
+        </div>
+        <div class="card">
+            <img src="https://flagcdn.com/w320/br.png" alt="Brazil">
+            <h3>Brazil</h3>
+            <p>Population: 211 million</p>
+            <p>Region: Americas</p>
+            <P>Capital: Brasília</P>
+        </div>
+        <div class="card">
+            <img src="https://flagcdn.com/w320/ng.png" alt="Nigeria">
+            <h3>Nigeria</h3>
+            <p>Population: 206 million</p>
+            <p>Region: Africa</p>
+            <P>Capital: Abuja</P>
+        </div>
+        <div class="card">
+            <Img src="https://flagcdn.com/w320/au.png" alt="Australia">
+            <h3>Australia</h3>
+            <p>Population: 25 million</p>   
+            <p>Region: Oceania</p>
+            <p>Capital: Canberra</p>
+        </div>
+        <div class="card">
+            <img src="https://flagcdn.com/w320/in.png" alt="India">
+            <h3>India</h3>
+            <p>Population: 1.38 billion</p>
+            <p>Region: Asia</p>
+            <P>Capital: New Delhi</P>
+        </div>
+        <div class="card">
+            <img src="https://flagcdn.com/w320/de.png" alt="Germany">
+            <h3>Germany</h3>
+            <p>Population: 83 million</p>
+            <p>Region: Europe</p>
+            <P>Capital: Berlin</P>
+        </div>
+        <div class="card">
+            <img src="https://flagcdn.com/w320/mx.png" alt="Mexico">
+            <h3>Mexico</h3>
+            <p>Population: 128 million</p>
+            <p>Region: Americas</p>
+            <P>Capital: Mexico City</P>
+        </div>
+    </div>
+    <button id="more">Load More Countries</button>
+    <footer>
+        <p>Countries of the World</p>
+        <p>&copy; 2026 Countries of the World. Built for global exploration.</p>
+        <div class="footer-links">
+            <a href="">About</a>
+            <a href="">Methodology</a>
+            <a href="">Data Sources</a>
+            <a href="">Privacy Policy</a>
+        </div>
+    </footer>
+</body>
+<script src="app.js"></script>
+</html>

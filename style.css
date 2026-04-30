@@ -1,0 +1,192 @@
+body{
+    font-family: 'Outfit', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f0f0;
+}
+nav{
+    background-color: #333;
+    color: white;
+    padding: 1rem 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    position: relative;
+    z-index: 100;
+}
+.nav-brand h3 {
+    margin: 0;
+}
+.hamburger {
+    display: none;
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+.nav-icons {
+    display: flex;
+    gap: 1rem;
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+nav a{
+    color: white;
+    text-decoration: none;
+}
+nav a:hover{
+    text-decoration: underline;
+}
+#container{
+    text-align: center;
+    padding: 2rem;
+}
+.search{
+    position: relative;
+    font-size: 1rem;
+}
+input{
+    padding: 0.8rem 1.8rem;
+    width: 100%;
+    max-width: 500px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 25px;
+    font-size: 16px;
+    outline: none;
+}
+.region-button{
+    list-style-type: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+.region-button button{
+    padding: 0.5rem 1rem;
+    border: 1px  solid #ccc;
+    background-color: white;
+    border-radius: 25px;
+    cursor: pointer;
+}
+.region-button button:hover{
+    background-color: #333;
+    color: white;
+}
+#loading-message{
+    font-size: 1.2rem;
+    color: #333;
+    margin-top: 2rem;
+    display: none;
+}
+#error{
+    font-size: 1.2rem;
+    color: red;
+    margin-top: 2rem;
+    display: none;
+}
+#content{
+    display: flex;
+    flex-wrap:wrap;
+    gap: 2rem;
+    justify-content: center;
+    padding: 2rem;
+}
+.card{
+   box-shadow: 0 2px 5px rgba(0,0,0,0.1); 
+   background-color: white;
+   border: 1px solid #ccc;
+   border-radius: 10px;
+   width: 200px;
+   padding: 1rem;
+   text-align: center;
+}
+.card img{
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+    border-bottom: 1px solid #ccc;
+    margin-bottom: 1rem;
+}
+#more{
+    display: block;
+    margin: 2rem auto;
+    padding: 0.8rem 1.5rem;
+    border: none;
+    border-radius: 25px;
+    background-color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+#more:hover{
+    background-color: #333;
+    color: white;
+}
+footer{
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 2.5rem 1rem;
+}
+footer p{
+    margin: 0.5rem 0;
+    color: #ccc;
+}
+.footer-links {
+    margin-top: 1.5rem;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+.footer-links a{
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+.footer-links a:hover{
+    color: #00ffcc;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .hamburger {
+        display: block;
+    }
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        margin-top: 1rem;
+        gap: 1rem;
+    }
+    .nav-links.active {
+        display: flex;
+    }
+    .card {
+        width: 100%;
+        max-width: 300px;
+    }
+}
+
+@media (max-width: 480px) {
+    #container {
+        padding: 1rem;
+    }
+    .region-button {
+        gap: 0.5rem;
+    }
+    .region-button button {
+        padding: 0.5rem;
+        font-size: 0.9rem;
+    }
+}
