@@ -7,15 +7,38 @@ body{
 nav{
     background-color: #333;
     color: white;
-    padding: 1rem;
+    padding: 1rem 2rem;
     display: flex;
     align-items: center;
     justify-content: space-between;
+    position: relative;
+    z-index: 100;
+}
+.nav-brand h3 {
+    margin: 0;
+}
+.hamburger {
+    display: none;
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+.nav-icons {
+    display: flex;
+    gap: 1rem;
+    font-size: 1.2rem;
+    cursor: pointer;
 }
 nav a{
     color: white;
     text-decoration: none;
-    margin-left: 1rem;
 }
 nav a:hover{
     text-decoration: underline;
@@ -30,7 +53,9 @@ nav a:hover{
 }
 input{
     padding: 0.8rem 1.8rem;
-    width: 500px;
+    width: 100%;
+    max-width: 500px;
+    box-sizing: border-box;
     border: 1px solid #ccc;
     border-radius: 25px;
     font-size: 16px;
@@ -39,6 +64,7 @@ input{
 .region-button{
     list-style-type: none;
     display: flex;
+    flex-wrap: wrap;
     justify-content: center;
     gap: 1rem;
     margin-top: 1rem;
@@ -116,4 +142,43 @@ footer a{
     color: white;
     text-decoration: none;
     margin: 0 0.5rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .hamburger {
+        display: block;
+    }
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: #333;
+        padding: 1rem 0;
+        z-index: 10;
+        gap: 1rem;
+    }
+    .nav-links.active {
+        display: flex;
+    }
+    .card {
+        width: 100%;
+        max-width: 300px;
+    }
+}
+
+@media (max-width: 480px) {
+    #container {
+        padding: 1rem;
+    }
+    .region-button {
+        gap: 0.5rem;
+    }
+    .region-button button {
+        padding: 0.5rem;
+        font-size: 0.9rem;
+    }
 }

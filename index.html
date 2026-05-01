@@ -9,29 +9,36 @@
 </head>
 <body>
     <nav>
-        <h3><i class="fa-solid fa-earth-americas"></i> Countries of the World</h3>
-        <a href="">Explore</a>
-        <a href="">Regions</a>
-        <a href="">Statistics</a>
-     <div style="display:flex; gap:1rem;">
-        <i class="fas fa-moon"></i>
-        <i class="fas fa-globe"></i>
-     </div>    
+        <div class="nav-brand">
+            <h3><i class="fa-solid fa-earth-americas"></i> Countries of the World</h3>
+        </div>
+        <button class="hamburger" id="hamburger" onclick="document.getElementById('nav-links').classList.toggle('active')">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+        <div class="nav-links" id="nav-links">
+            <a href="">Explore</a>
+            <a href="">Regions</a>
+            <a href="">Statistics</a>
+            <div class="nav-icons">
+                <i class="fa-solid fa-moon"></i>
+                <i class="fa-solid fa-language"></i>
+            </div>
+        </div>
     </nav>
     <div id="container">
         <h2>Discover the World</h2>
         <p>Explore detailed information about nations across the globe,
              from population statistics to cultural highlights.
         </p>
-        <div class="search" id="search">
-            <input type="text" placeholder="Search for a country..." />
+        <div class="search">
+            <input id="search" type="text" placeholder="Search for a country..." />
         </div>
         <div class="region-button">
-            <button>Africa</button>
-            <button>Americas</button>
-            <button>Asia</button>
-            <button>Europe</button>
-            <button>Oceania</button>
+            <button data-region="Africa">Africa</button>
+            <button data-region="Americas">Americas</button>
+            <button data-region="Asia">Asia</button>
+            <button data-region="Europe">Europe</button>
+            <button data-region="Oceania">Oceania</button>
         </div>
         <p id="loading-message">Loading Countries...</p>
         <p id="error">Failed to load Countries.</p>
