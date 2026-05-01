@@ -1,5 +1,5 @@
 body{
-    font-family: Arial, sans-serif;
+    font-family: 'Outfit', sans-serif;
     margin: 0;
     padding: 0;
     background-color: #f0f0f0;
@@ -11,6 +11,7 @@ nav{
     display: flex;
     align-items: center;
     justify-content: space-between;
+    flex-wrap: wrap;
     position: relative;
     z-index: 100;
 }
@@ -133,15 +134,27 @@ footer{
     background-color: #333;
     color: white;
     text-align: center;
-    padding: 1rem;
+    padding: 2.5rem 1rem;
 }
 footer p{
     margin: 0.5rem 0;
+    color: #ccc;
 }
-footer a{
+.footer-links {
+    margin-top: 1.5rem;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+.footer-links a{
     color: white;
     text-decoration: none;
-    margin: 0 0.5rem;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+.footer-links a:hover{
+    color: #00ffcc;
 }
 
 /* Responsive Design */
@@ -152,13 +165,8 @@ footer a{
     .nav-links {
         display: none;
         flex-direction: column;
-        position: absolute;
-        top: 100%;
-        left: 0;
         width: 100%;
-        background-color: #333;
-        padding: 1rem 0;
-        z-index: 10;
+        margin-top: 1rem;
         gap: 1rem;
     }
     .nav-links.active {
